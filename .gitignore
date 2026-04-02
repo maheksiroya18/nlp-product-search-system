@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+__init__.py
+venv/
+.venv/
+ENV/
+env/
+.env
+
+# Models & Embeddings
+*.npy
+*.pth
+*.pt
+.cache/
+
+# Logs
+*.log
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local Settings
+.DS_Store

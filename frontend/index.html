@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SearchIQ</title>
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- These will be served relative to root -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span class="icon">🔍</span>
+                <span class="text">SearchIQ</span>
+            </div>
+            <div class="subtitle">Search products in    English</div>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">    
+            <div class="search-input-wrapper">
+                <input type="text" id="searchInput" placeholder="Search like 'apple black mobile under 5000'..." autocomplete="off">
+                <button id="searchBtn">
+                    <span class="btn-text">Search</span>
+                </button>
+            </div>
+            <div class="suggestions" id="suggestions">
+                <span class="label">Try:</span>
+                <button class="suggestion-chip">apple mobile</button>
+                <button class="suggestion-chip">fastrack watch under 5000</button>
+                <button class="suggestion-chip">cheapest samsung</button>
+            </div>
+        </div>
+
+        <!-- Feedback Section (NLP Extraction Display) -->
+        <div class="nlp-feedback hidden" id="nlpFeedback">
+            <div class="filter-pills" id="filterPills">
+                <!-- Pills populated dynamically -->
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <main class="results-container">
+            <div class="results-header">
+                <span class="count-text" id="resultCount">Showing 8 products total</span>
+            </div>
+            <div class="results-grid" id="resultsGrid">
+                <!-- Product cards populated dynamically -->
+                <div class="empty-state">
+                    <div class="empty-icon">🛒</div>
+                    <div class="empty-text">Start searching for products...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

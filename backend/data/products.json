@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15",
+    "category": "mobile",
+    "brand": "apple",
+    "color": "black",
+    "price": 600,
+    "description": "Latest Apple iPhone with dynamic island."
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 13",
+    "category": "mobile",
+    "brand": "apple",
+    "color": "black",
+    "price": 48000,
+    "description": "Compact and powerful iPhone."
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S23",
+    "category": "mobile",
+    "brand": "samsung",
+    "color": "black",
+    "price": 74999,
+    "description": "Premium Android experience."
+  },
+  {
+    "id": 4,
+    "name": "Fastrack Reflex Beat",
+    "category": "smart watch",
+    "brand": "fastrack",
+    "color": "black",
+    "price": 1995,
+    "description": "Stylish fitness tracker."
+  },
+  {
+    "id": 5,
+    "name": "Fastrack Revoltt FS1",
+    "category": "smart watch",
+    "brand": "fastrack",
+    "color": "blue",
+    "price": 2495,
+    "description": "Advanced smartwatch with 1.83 display."
+  },
+  {
+    "id": 6,
+    "name": "Titan Neo Analog",
+    "category": "smart watch",
+    "brand": "titan",
+    "color": "dark blue",
+    "price": 3500,
+    "description": "Elegant analog watch from Titan."
+  },
+  {
+    "id": 7,
+    "name": "Fastrack smart watch pink",
+    "category": "smart watch",
+    "brand": "fastrack",
+    "color": "pink",
+    "price": 3999,
+    "description": "Trendy pink smartwatch."
+  },
+  {
+    "id": 8,
+    "name": "Samsung Galaxy Watch 6",
+    "category": "smart watch",
+    "brand": "samsung",
+    "color": "black",
+    "price": 25000,
+    "description": "Health tracking powerhouse."
+  },
+    {
+    "id": 9,
+    "name": "Apple Watch 6",
+    "category": "smart watch",
+    "brand": "apple",
+    "color": "black",
+    "price": 25000,
+    "description": "Health tracking powerhouse."
+  },
+  {
+    "id": 10,
+    "name": "Fancy tops",
+    "category": "women tops",
+    "brand": "zara",
+    "color": "black",
+    "price": 2500,
+    "description": "A party wear fency tops for women."
+  }
+]

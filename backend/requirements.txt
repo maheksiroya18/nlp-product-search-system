@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+jinja2
+python-multipart
+sentence-transformers
+scikit-learn
+numpy
+python-dotenv
+thefuzz[speedup]
+pytest
+pytest-cov
